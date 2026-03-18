@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Page background: #F6FAFD → oklch(0.975 0.012 220) */
+    --background: 0.975 0.012 220;
+    /* Card/header: #FFFFFF */
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.005 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.005 240;
+
+    /* Primary text: #111827 */
+    --foreground: 0.15 0.005 240;
+
+    /* Primary accent: #1E88E5 → oklch(0.59 0.19 250) */
+    --primary: 0.59 0.19 250;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: light blue-gray */
+    --secondary: 0.94 0.015 220;
+    --secondary-foreground: 0.15 0.005 240;
+
+    /* Muted: secondary text #6B7280 */
+    --muted: 0.96 0.01 220;
+    --muted-foreground: 0.52 0.01 240;
+
+    /* Accent: teal #18B7B0 → oklch(0.66 0.12 192) */
+    --accent: 0.66 0.12 192;
+    --accent-foreground: 1 0 0;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Border: #D9E3EA → oklch(0.9 0.018 220) */
+    --border: 0.9 0.018 220;
+    --input: 0.9 0.018 220;
+    --ring: 0.59 0.19 250;
+
+    /* Hero band background: #EAF6FA → oklch(0.962 0.022 210) */
+    --hero-band: 0.962 0.022 210;
+
+    /* Status colors */
+    --status-green: 0.72 0.2 145;
+    --status-yellow: 0.82 0.16 85;
+    --status-gray: 0.8 0.015 220;
+
+    --chart-1: 0.59 0.19 250;
+    --chart-2: 0.66 0.12 192;
+    --chart-3: 0.72 0.2 145;
+    --chart-4: 0.82 0.16 85;
+    --chart-5: 0.577 0.245 27.325;
+
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.15 0.005 240;
+    --sidebar-primary: 0.59 0.19 250;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.015 220;
+    --sidebar-accent-foreground: 0.15 0.005 240;
+    --sidebar-border: 0.9 0.018 220;
+    --sidebar-ring: 0.59 0.19 250;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: "Inter", sans-serif;
+  }
+}
